@@ -18,9 +18,8 @@ type Model = {
 // ▼ 教材名・説明文はここを書き換えるだけで反映されます
 const models: Model[] = [
   { id: "water-flow", title: "水流", description: "水の流れを3Dで観察できます", file: "/models/water-flow.usdz" },
-  { id: "atmosphere", title: "大気の働き", description: "大気のはたらきを3Dで観察できます", file: "/models/atmosphere.usdz" },
-  { id: "atomic-structure", title: "原子構造", description: "原子の構造を3Dで観察できます", file: "/models/atomic-structure.usdz" },
   { id: "series-circuit", title: "直列回路", description: "直列回路を3Dで観察できます", file: "/models/series-circuit.reality" },
+  { id: "atomic-structure", title: "原子構造", description: "原子の構造を3Dで観察できます", file: "/models/atomic-structure.usdz" },
 ];
 
 /** 仮サムネイル（立方体のアイコン＋「ARで見る」）をSVGのデータURIとして生成 */
